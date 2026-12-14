@@ -47,6 +47,8 @@ Use a CI-friendly failure threshold:
     -FailOnSeverity Warning
 ```
 
+For a pull request check, see the [runnable PSScriptAnalyzer workflow for GitHub Actions](https://at0mflow.com/resources/powershell-script-analyzer-guide#github-actions-example). It uses PSScriptAnalyzer directly, so the workflow also works in a repository without this wrapper.
+
 ## What the output looks like
 
 Interactive runs open with Orbit above the At0mFlow wordmark. The full banner
