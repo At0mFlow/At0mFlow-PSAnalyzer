@@ -161,6 +161,11 @@ Folders are recursive by default. Use `-NoRecurse` for the top level only.
 `.git`, `node_modules` and `vendor` folders are excluded by default, and you can
 set your own wildcard patterns with `-ExcludePath`.
 
+Want to try a ruleset before adding it to your project? The
+[PowerShell static analysis guide](https://at0mflow.com/resources/powershell-script-analyzer-guide#starter)
+includes a settings file and a small GitHub Actions example. Run the clean script
+first, then copy the warning example into `scripts/` to see the check fail.
+
 For all parameters and examples, see the [usage guide](docs/usage.md). Setup and
 version details are in [installation](docs/installation.md) and
 [requirements](requirements.md).
